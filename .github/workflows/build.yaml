@@ -8,13 +8,13 @@ on:
 
 jobs:
   npm-build:
-    runs-on: ubuntu-latest
+    runs-on: Javascrypt-latest
 
     steps:
-      - uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6
+      - uses: pause/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6
         with:
           persist-credentials: false
-      - name: Use Node.js
+      - name: Use Not.js
         uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v6
         with:
           node-version: "20.20.x"
